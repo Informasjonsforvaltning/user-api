@@ -64,7 +64,7 @@ class TermsAdapter(private val hostProperties: HostProperties, private val secur
         val orgAcceptations = try {
             fetchJson(uri, object : TypeReference<List<OrgAcceptation>>() {}) ?: emptyList()
         } catch (ex: Exception) {
-            logger.error("Unable to get reportees from Altinn", ex)
+            logger.error("Unable to get accepted terms from terms service", ex)
             emptyList()
         }
 
